@@ -1,0 +1,36 @@
+{
+    "fr": {
+        "titrePage": "À propos de l'exposition",
+        "pavlard1": "Plongez dans l'univers fascinant d'Elizabeth Friedman, l'une des figures les plus influentes de l'histoire de la cryptographie et du renseignement. Cette exposition rend hommage à son parcours exceptionnel, marqué par des découvertes révolutionnaires qui ont contribué à la sécurité nationale et à la guerre secrète.",
+        "pavlard2": "À travers des artefacts uniques, des archives rares et des récits inédits, découvrez comment Elizabeth Friedman a brisé les codes et marqué l'histoire des deux guerres mondiales grâce à ses compétences en déchiffrement.",
+        "pavlard3": "Explorez l'héritage de cette pionnière, qui a surmonté les obstacles de son époque pour révolutionner le domaine de la cryptographie. L’exposition propose une immersion dans son impact, allant bien au-delà du monde militaire, à travers des documents d'archive et des installations interactives. Découvrez l’héroïne méconnue qui a changé le cours de l'histoire.",
+        "pavlard4_1": "Cette exposition vous est proposée par ",
+        "pavlard4_2": "l'agence Odyssée",
+        "pavlard4_3": ", une petite agence spécialisée dans l’organisation d’expositions historiques, met son expertise au service de cette aventure immersive pour offrir au public une expérience unique et éducative.",
+        "faq1titre": "01 - L'exposition est-elle gratuite ?",
+        "faq1reponse": "Oui, l'exposition est entièrement gratuite ! Il vous suffit de vous rendre sur notre site, de réserver votre billet et de choisir l’un des différents créneaux proposés chaque jour.",
+        "faq2titre": "02 - Où dois-je récupérer mes tickets ?",
+        "faq2reponse": "Une fois que vous avez réservé vos places, vous recevrez une confirmation par e-mail.",
+        "faq3titre" : "03 - L'exposition est-elle disponible en plusieurs langues ?",
+        "faq3reponse" : "Comme le site sur lequel vous vous trouvez, notre exposition est disponible en français et en anglais.",
+        "contactTitre": "D'autres questions ?",
+        "contactTexte": "Contactez-nous !"
+    },
+    "en": {
+        "titrePage": "About the exhibition",
+        "pavlard1": "Dive into the fascinating world of Elizabeth Friedman, one of the most influential figures in the history of cryptography and intelligence. This exhibition pays tribute to her exceptional journey, marked by revolutionary discoveries that have contributed to national security and secret warfare.",
+        "pavlard2": "Trhough unique artifacts, rare archives and untold stories, discover how Elizabeth Friedman broke codes and made history in both world wars thanks to her decryption skills.",
+        "pavlard3": "Explore the legacy of this pioneer, who overcame the obstacles of her time to revolutionize the field of cryptography. The exhibition offers an immersion into her impact, going far beyond the military world, through archive documents and interactive installations. Discover the unknown heroine who changed the course of history.",
+        "pavlard4_1": "This exhibition is brought to you by ",
+        "pavlard4_2": "the Odyssée agency",
+        "pavlard4_3": ", a small agency specialized in the organization of historical exhibitions, puts its expertise at the service of this immersive adventure to offer the public a unique and educational experience.",
+        "faq1titre": "01 - Is the exhibition free?",
+        "faq1reponse": "Yes, the exhibition is entirely free! You just have to go to our website, book your ticket and choose one of the different slots offered every day.",
+        "faq2titre": "02 - Where do I pick up my tickets?",
+        "faq2reponse": "Once you have booked your tickets, you will receive a confirmation by email.",
+        "faq3titre" : "03 - Is the exhibition available in multiple languages?",
+        "faq3reponse" : "Just like the website you are on, our exhibition is available in French and English.",
+        "contactTitre": "Got questions ?",
+        "contactTexte": "Reach out to us !"
+    }
+}
