@@ -1,4 +1,4 @@
-# Site exposition sur Elizebeth Friedman
+# Site exposition sur Elizebeth Friedman (projet scolaire)
 
 S'assurer de bien aveoir node.js pour exécuter des commandes npm
 
